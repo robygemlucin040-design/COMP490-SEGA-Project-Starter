@@ -7,10 +7,10 @@
 
 | Field | Value |
 | --- | --- |
-| Project | [Project name] |
-| Authors | [Names] |
-| Version | [For example, 1.0] |
-| Last updated | [YYYY-MM-DD] |
+| Project | [RPG Quest Tracker] |
+| Authors | [Roby Gem Lucin] |
+| Version | [1.0] |
+| Last updated | [2026-12-27] |
 | Status | [Draft / In review / Approved] |
 
 ## 1. Purpose and Scope
@@ -60,11 +60,15 @@ tests, architecture decisions, and future changes can refer to it.
 
 | ID | Requirement | Priority | Acceptance criteria |
 | --- | --- | --- | --- |
-| FR-001 | The system shall [perform an observable behavior] when [condition]. | Must | Given [context], when [action], then [result]. |
-| FR-002 | The system shall [perform another observable behavior]. | Should | [Measurable evidence that the requirement is met] |
+| FR-001 | The system shall show a quest and when I click an 'Add Quest button'. | Must | Given [context], when [action], then [result]. |
+| FR-002 | The system shall add an objective as complete, and the quest as 'In progress'. | Should | [Measurable evidence that the requirement is met] |
+| FR-003 | The system shall add an objective as complete, and the quest as 'In progress'. | Should | [Measurable evidence that the requirement is met] |
+| FR-004 | The system shall add an objective as complete, and the quest as 'In progress'. | Should | [Measurable evidence that the requirement is met] |
+| FR-005 | The system shall add an objective as complete, and the quest as 'In progress'. | Should | [Measurable evidence that the requirement is met] |
 
 Priority should be one of **Must**, **Should**, **Could**, or **Won't for this
 release**.
+
 
 ## 5. Non-Functional Requirements
 
