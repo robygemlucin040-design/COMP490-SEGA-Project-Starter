@@ -60,13 +60,13 @@ tests, architecture decisions, and future changes can refer to it.
 
 | ID | Requirement | Priority | Acceptance criteria |
 | --- | --- | --- | --- |
-| FR-001 | The tracker shall add a quest. | High | A quest must appear when I click an 'Add Quest' button. |
-| FR-002 | The tracker shall add an objective. | High | After I click an 'Add Quest button', the objective must appear under the quest title. |
-| FR-003 | The tracker shall handle two objectives under a quest. | Medium | At most, two objectives must appear under the titel |
-| FR-004 | The system shall mark one objective as complete, and the quest as 'In progress'. | Should | When I trigger the "Task complete", only the objective I triggered should be marked as complete. Other objectives remain unaffected, and the quest's status changes to "In progress" |
+| FR-001 | The tracker shall add a quest. | High | I will generate a quest instance when I click an 'Add Quest' button. |
+| FR-002 | The tracker shall generate an objective during quest creation. | High | After I click an 'Add Quest button', the objective must appear under the quest title. |
+| FR-003 | The tracker shall handle at most two objectives under a quest. | Medium | At most, two objectives must be able to appear under the quest instance. |
+| FR-004 | The system shall mark one objective as complete, and the quest instance as 'In progress'. | Should | When I trigger the "Task complete", I should only trigger the objective I marked as complete. Other objectives remain unaffected, and the quest's status changes to "In progress" |
 | FR-005 | The system shall mark at least one objective as complete,| Medium-Low | When triggering "Task complete" for certain objectives, only those objectives are marked as complete. Quest is still in "In progress" status |
 | FR-006 | The system shall mark a quest as complete,| Medium-High | I trigger "Quest complete" or set all objectives to complete. Quest switches to "Complete" status |
-| FR-007 | The system shall record the progress of all quests,| High | While I trigger an objective or quest, the other quests, or unrelated tasks remain unchanged. |
+| FR-007 | The system shall record the progress of all quests,| High | The progress of other quests must be recorded and independent of other quests |
 
 
 Priority should be one of **Must**, **Should**, **Could**, or **Won't for this
@@ -145,3 +145,10 @@ rows as implementation progresses.
 | Term | Definition |
 | --- | --- |
 | [Domain term or acronym] | [Plain-language meaning] |
+
+# 12 AI-Assisted Requirements Review
+Recommendation 1: I need to specify required quest information and initial status for FR-001. I modified the requirement to say "quest instance" instead of saying a quest. I didn't determine what information I want my quest tracker to track (i.e. experience, checkpoints); I just want to manually test the mechanic so that I don't get occupied.
+
+Recommendation 2: For FR-002, I need to specify whether objectives are added during quest creation or independently.
+
+Recommendation 3: For FR_007, apparently  have mismatched criteria
