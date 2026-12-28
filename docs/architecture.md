@@ -32,7 +32,7 @@ parts, and how they collaborate to serve the product goal.]
 - **Constraint:** The starter uses FastAPI for HTTP handling and SQLite for
   local persistence unless the project team documents a justified change.
 - **Constraint:** This team cconsists of one (1) person
-- **Assumption:** The tracker is for a small game.
+- **Assumption:** The tracker is for a linear game.
 
 ## 2. System Context
 
