@@ -139,8 +139,7 @@ sensitive-data handling, and relevant threats. Do not record secrets here.]
 
 ### 7.2 Reliability and Error Handling
 
-[Describe expected failures, exception boundaries, recovery, consistency, and
-user-visible error behavior.]
+I expect that I will accidentally trigger a quest different from my request. I can also trigger tasks from different quests, altering results during test runs. Upon immediate detection, I will terminate the run.
 
 ### 7.3 Performance and Scalability
 
