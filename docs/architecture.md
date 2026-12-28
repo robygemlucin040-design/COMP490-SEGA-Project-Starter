@@ -41,7 +41,7 @@ Mermaid diagram is optional; edit it or replace it with a linked image.]
 
 ```mermaid
 flowchart LR
-    User[User] -->|Uses| System[Project System]
+    User[User] -->|Uses| System[RPG Quest Tracker]
     System -->|Reads and writes| DB[(SQLite)]
     System -->|Calls, if applicable| External[External Service]
 ```
