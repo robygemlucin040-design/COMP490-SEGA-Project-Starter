@@ -23,8 +23,9 @@ parts, and how they collaborate to serve the product goal.]
 
 ### 1.2 Architecture Goals
 
-- [Quality or business goal that materially influences the design]
-- [Another design goal, ideally linked to an SRS requirement]
+- I want to separate my code so that it's easy to insert and copy.
+
+- I want to be able to read and understand each part of my code.
 
 ### 1.3 Constraints and Assumptions
 
