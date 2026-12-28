@@ -151,4 +151,4 @@ Recommendation 1: I need to specify required quest information and initial statu
 
 Recommendation 2: For FR-002, I need to specify whether objectives are added during quest creation or independently.
 
-Recommendation 3: For FR_007, apparently  have mismatched criteria
+Recommendation 3: For FR_007, apparently  have mismatched criteria. I modified FR-007 for clarity.
