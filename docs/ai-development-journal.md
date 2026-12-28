@@ -52,3 +52,8 @@ For each substantial AI-assisted change, record:
 - **Limitations and follow-up:** Students must create and explain their own ORM
   entities, relationships, constraints, validation schemas, and persistence
   behavior. The starter does not yet provide schema migrations.
+
+
+## Week 2 Journal Entry
+  Continuing my quest tracker, I asked Codex to review my requirements file. At this point, I set some functional requirements for my project; I want to create a quest tracker prototype showing complete and ongoing quests. Upon asking Codex to review the requirements files, I noticed it kept track of the amount of functional requirements. Not only that, it also analyzes their quality. There was some ambiguity for some of them. I was balancing technicality and simplicity, so I wasn’t sure how to describe, for example, adding a quest. After rewriting my functiional requirements, I decide to ask Codex to review them again. It turns out, it tracks my improvements as well. It even provides some revision recommendations. Then, when I reviewed ‘architecture.md’, I asked Codex about the overall goal. Initially, it felt redundant because it sounded like it’s talking about the entire project again. Then, upon scrolling down. I found the breakdown for the file. When I asked about architecture goals, it provided excerpts I can write down. I was worried that writing those prompts down counts as copying, so I’m trying to write something similar. Perhaps I should ask Codex to review the files and explain the purpose before working on it. Another lesson I should consider is just asking Codex about a section so that I can narrow my scope down.
+
