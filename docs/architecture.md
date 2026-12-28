@@ -113,14 +113,13 @@ transactions, external calls, or security boundaries are involved.
 
 ### 5.1 [Name of Key Workflow]
 
-1. [The client sends a request.]
+1. [The player ent sends a request.]
 2. [The API validates input and delegates work.]
 3. [The service applies business rules.]
 4. [Persistence completes or rolls back the operation.]
 5. [The API returns the documented result.]
 
-**Failure behavior:** [Describe validation errors, unavailable dependencies,
-rollback behavior, and what the user sees.]
+**Failure behavior:** [Player sees "Error:"]
 
 ## 6. Interfaces and Contracts
 
