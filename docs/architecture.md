@@ -8,10 +8,10 @@
 
 | Field | Value |
 | --- | --- |
-| Project | [Project name] |
-| Authors | [Names] |
-| Version | [For example, 1.0] |
-| Last updated | [YYYY-MM-DD] |
+| Project | [RPG QUest Tracker] |
+| Authors | [Roby Gem Lucin] |
+| Version | [1.0] |
+| Last updated | [2026-12-27] |
 | Status | [Draft / In review / Approved] |
 
 ## 1. Architecture Overview
