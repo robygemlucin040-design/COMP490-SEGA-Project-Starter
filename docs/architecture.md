@@ -72,13 +72,11 @@ cohesion; document any deliberate deviation.
 
 ```mermaid
 flowchart TD
-    Client --> API[API layer]
-    API --> Schemas[Pydantic schemas]
-    API --> Services[Service layer]
-    Services --> Models[SQLAlchemy ORM models]
-    Services --> Persistence[Persistence layer]
-    Models --> Persistence
-    Persistence --> Database[(SQLite via SQLAlchemy)]
+    A[Player] --> B[User Interface]
+    B --> C[FastAPI Routes]
+    C--> D[Quest Service]
+    D --> E[SQLAlchemy ORM models]
+    E --> F[(SQLite via SQLAlchemy)]
 ```
 
 ### 3.2 Dependency Rules
