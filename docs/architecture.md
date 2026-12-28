@@ -18,14 +18,13 @@
 
 ### 1.1 Summary
 
-[Describe the architecture in one short paragraph: its overall style, major
-parts, and how they collaborate to serve the product goal.]
+The RPG Quest Tracker is a web application that allows players to manage objectives and track completion. This application uses a user interface, FastAPI routes, application services, SQLAlchemy models, and a SQLLite database. 
 
 ### 1.2 Architecture Goals
 
-- I want to separate my code so that it's easy to insert and copy.
+- ** Modularity and reusability** I want to separate my code so that it's easy to insert and copy.
 
-- I want to be able to read and understand each part of my code.
+- ** Readability** I want to be able to read and understand each part of my code.
 
 ### 1.3 Constraints and Assumptions
 
