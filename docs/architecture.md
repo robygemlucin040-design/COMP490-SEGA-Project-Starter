@@ -94,7 +94,7 @@ cardinalities, keys, and constraints correspond to the ORM model definitions.]
 
 | Entity or table | Purpose | Key relationships | Integrity rules |
 | --- | --- | --- | --- |
-| [Entity] | [What it stores] | [References or ownership] | [Keys, uniqueness, checks, or deletion behavior] |
+| Quest  | Quest Name, Tasks Done, isComplete | [References or ownership] | [Keys, uniqueness, checks, or deletion behavior] |
 
 ### 4.2 Persistence Decisions
 
