@@ -30,7 +30,7 @@ The RPG Quest Tracker is a web application that allows players to manage objecti
 
 - **Constraint:** The starter uses FastAPI for HTTP handling and SQLite for
   local persistence unless the project team documents a justified change.
-- **Constraint:** This team cconsists of one (1) person
+- **Constraint:** This team consists of one (1) person
 - **Assumption:** The tracker is for a linear game.
 
 ## 2. System Context
